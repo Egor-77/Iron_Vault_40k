@@ -1,0 +1,318 @@
+
+/* Iron Vault General Styling -- Center Text, Background Color, Top and Bottom of Page Format, Main Header Colors, Creator Colors, Link Colors and Font Size */
+
+body {
+    background-color: #3d3b3b;
+    color:rgb(255, 254, 254);
+}
+
+
+.Center_Format {
+    text-align: center;
+}
+
+
+h1 {
+    color: #D4AF37;
+}
+
+
+h2 {
+    color:burlywood;
+}
+
+
+.Creator {
+    color:orangered;
+}
+
+
+.Ironvault_Links {
+    font-size: 19px
+}
+
+
+.Ironvault_Links a:link {
+    color:cyan;
+}
+
+
+.Ironvault_Links a:visited {
+    color:mediumpurple;
+}
+
+
+.Ironvault_Links a:hover {
+    color:forestgreen;
+}
+
+
+.Ironvault_Links a:active {
+    color:yellow;
+}
+
+
+/* Home Page Text Color, Video Dimensions, Font Size*/
+
+.Center_Format iframe {
+    width: 70%;
+    max-width: 560;
+    height: auto;
+    aspect-ratio: 16 / 9;   
+}
+
+
+#Space_Marines_h3 {
+    color: #0057B8;
+    font-size: 23px;
+}
+
+
+#Astra_Militarum_h3 {
+    color: #556b2f;
+    font-size: 23px;
+}
+
+
+#Adeptus_Mechanicus_h3 {
+    color: #8b0000;
+    font-size: 23px;
+}
+
+
+#Adeptus_Custodes_h3 {
+    color: #D4AF37;
+    font-size: 23px;
+}
+
+
+#Imperial_Knights_h3 {
+    color: #708090;
+    font-size: 23px;
+}
+
+
+#Imperial_Agents_h3 {
+    color: #6E1723;
+    font-size: 23px;
+}
+
+
+/* Game Cover Art Centering, Games Page Game Card Centerering, Link Fix, Dev and Publisher color, Link Font Size */
+
+.Game_Card {
+    text-align: center;
+}
+
+
+.Game_Cover_Art {
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.Game_Image_Link {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+.Game_Card nav.Ironvault_Links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+
+.Game_Card nav.Ironvault_Links a {
+    display: inline-block;
+    width: fit-content;
+}
+
+
+.Game_Card a.Ironvault_Links:link {
+    color: cyan;
+}
+
+
+.Game_Card a.Ironvault_Links:visited {
+    color: mediumpurple;
+}
+
+
+.Game_Card a.Ironvault_Links:hover {
+    color: forestgreen;
+}
+
+
+.Game_Card a.Ironvault_Links:active {
+    color: yellow;
+}
+
+
+/* Books Image Border Radius, Book Name Color and Font Size, Centering Links */
+
+.Book_Card {
+    text-align: center;
+}
+
+
+.Book_Image {
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.Book_Title {
+    color:burlywood;
+    font-size: 23px;
+}
+
+
+.Book_Card nav.Ironvault_Links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+
+.Book_Card nav.Ironvault_Links {
+    display: inline-block;
+    width: fit-content;
+}
+
+
+.Book_Card nav a{
+    text-align: center;
+    display: block;
+}
+
+
+/* About Me Portrait Border Radius, Freecodecamp Link and Email Link*/
+
+#About_Me_Portrait {
+    border-radius: 15px;
+}
+
+
+#Freecodecamp_Link {
+    font-size: 19px;
+}
+
+
+#Freecodecamp_Link:link {
+    color:cyan;
+}
+
+
+#Freecodecamp_Link:visited {
+    color:mediumpurple;
+}
+
+
+#Freecodecamp_Link:hover {
+    color:forestgreen;
+}
+
+
+#Freecodecamp_Link:active {
+    color:yellow;
+}
+
+
+#Email_Link {
+    font-size: 19px;
+}
+
+
+#Email_Link {
+    color:cyan;
+}
+
+
+#Email_Link:visited {
+    color:mediumpurple;
+}
+
+
+#Email_Link:hover {
+    color:forestgreen;
+}
+
+
+#Email_Link:active {
+    color:yellow;
+}
+
+
+/* Copywrite Notice Link */
+
+.Copywrite_Notice {
+    text-align: center;
+}
+
+
+.Copywrite_Notice a:link {
+    color:cyan;
+}
+
+
+.Copywrite_Notice a:visited {
+    color:mediumpurple;
+}
+
+
+.Copywrite_Notice a:hover {
+    color: forestgreen;
+}
+
+
+.Copywrite_Notice a:active {
+    color: yellow;
+}
+
+
+/* 404, Image Border, Error Text Color, Homepage Link Color and Font Size*/
+
+#Error_Image {
+    border-radius: 15px;
+}
+
+
+#Error_Text {
+    color:crimson;
+}
+
+
+#Return_Homepage_Link {
+    font-size: 19px;
+}
+
+
+#Return_Homepage_Link:link {
+    color:cyan;
+}
+
+
+#Return_Homepage_Link:visited {
+    color:mediumpurple;
+}
+
+
+#Return_Homepage_Link:hover {
+    color:forestgreen;
+}
+
+
+#Return_Homepage_Link:active {
+    color:yellow;
+}
