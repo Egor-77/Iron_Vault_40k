@@ -1,12 +1,15 @@
-=== Iron Vault 40K ===
+====
+Iron Vault 40K
+====
 
 
 An unofficial Warhammer 40,000 fan website dedicated to the Imperium of Man, its lore, games, books, and music.
 
 
 
-=== Features ===
-
+===
+Features 
+===
 
 Warhammer 40,000 Imperium lore and information.
 
@@ -21,8 +24,9 @@ Custom website design and navigation.
 Custom 404 error page.
 
 
-=== Technologies Used ===
-
+=== 
+Technologies Used 
+===
 
 ~HTML5
 
@@ -36,7 +40,9 @@ Custom 404 error page.
 
 
 
-=== Project Status ===
+===
+Project Status
+=== 
 
 
 In Development
@@ -44,7 +50,9 @@ In Development
 Iron Vault is an ongoing personal project. New content, features, and improvements will be added over time.
 
 
-=== Disclaimer ===
+=== 
+Disclaimer
+=== 
 
 
 Iron Vault is an unofficial fan website and is not affiliated with, endorsed by, or sponsored by Games Workshop.
