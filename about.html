@@ -30,12 +30,12 @@
             <header>
                 <section class="Center_Format">
                     <h1 id="Top">The Iron Vault's About Me</h1>
-                        <nav class="Ironvault_Links">
+                        <nav class="Ironvault_Links" aria-label="Top Navigation Links">
                             <a href="index">Home</a> |
                             <a href="music">Music</a> |
                             <a href="games">Games</a> |
                             <a href="books">Books</a> |
-                            <a href="#Bottom">About</a>
+                            <a href="#Bottom" aria-current="page">About</a>
                         </nav>
                     <hr>
                 </section>
@@ -46,7 +46,9 @@
             
             
             <!-- About me Image and Description -->
-            <section class="Center_Format">
+            <section class="Center_Format" aria-labelledby="About_me_Heading">
+
+                <h2 id="About_me_Heading">About Me</h2>
                     
                 <img id="About_Me_Portrait" 
                 title="Online Alias Portrait" 
@@ -68,7 +70,10 @@
                     <p>
                         I will be updating this website as I learn more <abbr title=HyperText Markup Language>HTML</abbr>, <abbr title=Cascading Style Sheets>CSS</abbr> and eventually, I would like to implement some Javascript.
                         
-                        If you have any feedback, suggestions, concerns or just want to get in touch email me at <a id="Email_Link" href="mailto:egorthebuilder@proton.me">EgortheBuilder@proton.me</a>.  Thank you for visiting Iron Vault!
+                        If you have any feedback, suggestions, concerns or just want to get in touch email me at <a id="Email_Link" href="mailto:egorthebuilder@proton.me">EgortheBuilder@proton.me</a>.  
+                    </p>
+                    <p>
+                        Thank you for visiting Iron Vault!
                     </p>
                 <hr>
             </section>
@@ -80,19 +85,19 @@
             <!-- Ironvault Bottom Navigation Links -->
             <footer>
                 <section class="Center_Format">
-                    <nav class="Ironvault_Links">
+                    <nav class="Ironvault_Links" aria-label="Bottom Navigation Links">
                         <a href="#Top">Home</a> |
                         <a href="music">Music</a> |
                         <a href="games">Games</a> |
                         <a href="books">Books</a> |
-                        <a href="about">About</a>
+                        <a href="about" aria-current="page">About</a>
                     </nav>
                 </section>
                 
                 
                 <!-- Copywrite Notice -->
                 <section id="Bottom" class="Copywrite_Notice">
-                    <small>
+                    <small aria-label="Copy Write Notice">
                         Iron Vault is a nonprofit unofficial fan website and is not affiliated with, endorsed by, or sponsored by <a target="_blank" rel="noopener noreferrer" href="https://www.warhammer.com/en-US/home">Games Workshop</a>.
                     </small>
                 </section>
